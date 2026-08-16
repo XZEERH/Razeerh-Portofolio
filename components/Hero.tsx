@@ -12,7 +12,10 @@ export default function Hero() {
   return (
     <section id="home" className="relative h-screen w-full flex flex-col items-center justify-center overflow-hidden">
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-white/5 rounded-full blur-[100px] pointer-events-none" />
-      <div className="absolute inset-0 z-0 pointer-events-auto">
+      <div
+        className="absolute inset-0 z-0 pointer-events-auto"
+        style={{ touchAction: "pan-y" }}
+      >
         <RobotScene />
       </div>
 
