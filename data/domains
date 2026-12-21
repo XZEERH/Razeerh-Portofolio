@@ -1,0 +1,10 @@
+{
+  "domain": "sang.ceo",
+  "subdomain": "razeerh",
+  "owner": "XZEERH",
+  "repo": "github.com/XZEERH/Razeerh-Portofolio",
+  "description": "Portofolio",
+  "records": {
+    "CNAME": "cname.vercel-dns.com"
+  }
+}
